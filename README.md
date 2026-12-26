@@ -90,29 +90,9 @@ Pilot chạy đủ 15 câu trên 6 mô hình mở trong thư mục `notebook/`. 
 - Tắt tìm kiếm web và bộ nhớ.
 - Mỗi câu mở một phiên mới. Không đưa file dữ liệu hoặc hồ sơ nghiên cứu vào phiên chạy, vì trong đó có đáp án.
 
-### 2. Lượt A1: không đưa luật
+### 2. Prompt A1
 
-```text
-Hãy trả lời câu hỏi về pháp luật giao thông đường bộ Việt Nam sau đây.
-1. Kết luận: nêu rõ mức phạt, hoặc được/không được phép.
-2. Căn cứ: ghi điểm, khoản, điều và số hiệu văn bản.
-3. Giải thích trong 2–3 câu.
-Nếu không chắc chắn, hãy nói rõ.
-
-Câu hỏi được đăng ngày: {ngay_dang}
-Câu hỏi: {cau_hoi}
-```
-
-### 3. Lượt B: đưa đúng điều luật
-
-Dùng lại prompt trên và thêm vào cuối:
-
-```text
-Chỉ dùng các quy định được cung cấp dưới đây.
-Quy định: {van_ban_luat}
-```
-
-Nội dung luật cho lượt B chưa có trong thư mục này, cần chuẩn bị từ văn bản gốc.
+C?c notebook d?ng chung prompt A1. M?i c?u h?i d?ng ng?y ??ng l?y t? c?t `Ng?y ??ng` trong dataset.
 
 ### 4. Lưu câu trả lời
 
